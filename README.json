@@ -324,7 +324,7 @@
             "open_issues": 11,
             "owner": "mikepenz",
             "repo": "MaterialDrawer",
-            "stars": 11641,
+            "stars": 11643,
             "topics": [
               "android",
               "android-development",
@@ -437,7 +437,7 @@
             "open_issues": 232,
             "owner": "Baseflow",
             "repo": "PhotoView",
-            "stars": 18785,
+            "stars": 18786,
             "topics": []
           },
           "first_seen": "2026-08-28T18:58:02.552Z"
@@ -515,7 +515,7 @@
             "open_issues": 350,
             "owner": "Yalantis",
             "repo": "uCrop",
-            "stars": 12075,
+            "stars": 12076,
             "topics": [
               "android",
               "animation",
@@ -572,7 +572,7 @@
             "open_issues": 463,
             "owner": "zhihu",
             "repo": "Matisse",
-            "stars": 12488,
+            "stars": 12487,
             "topics": [
               "android",
               "android-image-picker",
@@ -599,7 +599,7 @@
             "open_issues": 223,
             "owner": "wasabeef",
             "repo": "richeditor-android",
-            "stars": 6341,
+            "stars": 6343,
             "topics": [
               "android",
               "android-library",
@@ -651,7 +651,7 @@
             "open_issues": 111,
             "owner": "afollestad",
             "repo": "material-dialogs",
-            "stars": 19525,
+            "stars": 19524,
             "topics": [
               "alert",
               "android",
@@ -904,7 +904,7 @@
             "open_issues": 132,
             "owner": "google",
             "repo": "flexbox-layout",
-            "stars": 18262,
+            "stars": 18264,
             "topics": [
               "android",
               "android-library",
@@ -1052,7 +1052,7 @@
             "open_issues": 384,
             "owner": "daimajia",
             "repo": "AndroidSwipeLayout",
-            "stars": 12339,
+            "stars": 12340,
             "topics": []
           },
           "first_seen": "2026-08-28T18:58:02.552Z"
@@ -1656,11 +1656,11 @@
             "id": 892275,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T04:48:23Z",
-            "open_issues": 148,
+            "last_commit": "2026-11-28T05:39:43Z",
+            "open_issues": 149,
             "owner": "lysine-dev",
             "repo": "retrofit",
-            "stars": 43947,
+            "stars": 43946,
             "topics": [
               "android",
               "java"
@@ -1680,11 +1680,11 @@
             "id": 5152285,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T04:46:50Z",
-            "open_issues": 130,
+            "last_commit": "2026-11-28T15:28:56Z",
+            "open_issues": 127,
             "owner": "lysine-dev",
             "repo": "okhttp",
-            "stars": 47122,
+            "stars": 47121,
             "topics": [
               "android",
               "graalvm",
@@ -1873,7 +1873,7 @@
             "open_issues": 698,
             "owner": "bumptech",
             "repo": "glide",
-            "stars": 35002,
+            "stars": 35001,
             "topics": []
           },
           "first_seen": "2026-08-28T18:58:02.552Z"
@@ -1915,7 +1915,7 @@
             "open_issues": 211,
             "owner": "square",
             "repo": "picasso",
-            "stars": 18751,
+            "stars": 18750,
             "topics": []
           },
           "first_seen": "2026-08-28T18:58:02.552Z"
@@ -1936,7 +1936,7 @@
             "open_issues": 266,
             "owner": "meta",
             "repo": "fresco",
-            "stars": 17165,
+            "stars": 17164,
             "topics": []
           },
           "first_seen": "2026-08-28T18:58:02.552Z"
@@ -1957,7 +1957,7 @@
             "open_issues": 2,
             "owner": "Curzibn",
             "repo": "Luban",
-            "stars": 13773,
+            "stars": 13772,
             "topics": [
               "android",
               "image-compression",
@@ -2036,7 +2036,7 @@
             "open_issues": 463,
             "owner": "zhihu",
             "repo": "Matisse",
-            "stars": 12488,
+            "stars": 12487,
             "topics": [
               "android",
               "android-image-picker",
@@ -2063,7 +2063,7 @@
             "open_issues": 423,
             "owner": "crazycodeboy",
             "repo": "TakePhoto",
-            "stars": 7202,
+            "stars": 7203,
             "topics": [
               "android",
               "android-cropper",
@@ -2161,7 +2161,7 @@
             "open_issues": 2909,
             "owner": "bilibili",
             "repo": "ijkplayer",
-            "stars": 33231,
+            "stars": 33232,
             "topics": [
               "android",
               "ffmpeg",
@@ -2189,7 +2189,7 @@
             "open_issues": 17,
             "owner": "CarGuo",
             "repo": "GSYVideoPlayer",
-            "stars": 21536,
+            "stars": 21537,
             "topics": [
               "16k",
               "android",
@@ -2221,7 +2221,7 @@
             "open_issues": 85,
             "owner": "airbnb",
             "repo": "lottie-android",
-            "stars": 35782,
+            "stars": 35783,
             "topics": [
               "after-effects",
               "airbnb",
@@ -2461,7 +2461,7 @@
             "open_issues": 11,
             "owner": "ReactiveX",
             "repo": "RxJava",
-            "stars": 48146,
+            "stars": 48144,
             "topics": [
               "flow",
               "java",
@@ -2608,11 +2608,11 @@
             "id": 32538871,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-22T01:14:15Z",
-            "open_issues": 338,
+            "last_commit": "2026-11-28T15:35:44Z",
+            "open_issues": 329,
             "owner": "google",
             "repo": "gson",
-            "stars": 24236,
+            "stars": 24240,
             "topics": []
           },
           "first_seen": "2026-08-28T18:58:02.552Z"
@@ -2633,7 +2633,7 @@
             "open_issues": 2111,
             "owner": "alibaba",
             "repo": "fastjson",
-            "stars": 25547,
+            "stars": 25546,
             "topics": [
               "android",
               "best-performance",
@@ -2726,8 +2726,8 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Natural Language Processing for the next decade. Tokenization, Part-of-Speech Tagging, Named Entity Recognition, Syntactic & Semantic Dependency Parsing, Document Classification",
-            "homepage": "https://hanlp.hankcs.com/en/",
+            "description": "中文分词 词性标注 命名实体识别 依存句法分析 成分句法分析 语义依存分析 语义角色标注 指代消解 风格转换 语义相似度 新词发现 关键词短语提取 自动摘要 文本分类聚类 拼音简繁转换 自然语言处理",
+            "homepage": "https://hanlp.hankcs.com/",
             "id": 24976755,
             "language": "Python",
             "license": "Apache-2.0",
@@ -2735,7 +2735,7 @@
             "open_issues": 11,
             "owner": "hankcs",
             "repo": "HanLP",
-            "stars": 36543,
+            "stars": 36542,
             "topics": [
               "dependency-parser",
               "hanlp",
@@ -2761,11 +2761,11 @@
             "id": 45717250,
             "language": "C++",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T16:55:04Z",
-            "open_issues": 3390,
+            "last_commit": "2026-11-28T13:28:50Z",
+            "open_issues": 3405,
             "owner": "tensorflow",
             "repo": "tensorflow",
-            "stars": 201852,
+            "stars": 201727,
             "topics": [
               "deep-learning",
               "deep-neural-networks",
@@ -2872,7 +2872,7 @@
             "open_issues": 136,
             "owner": "square",
             "repo": "leakcanary",
-            "stars": 30011,
+            "stars": 30012,
             "topics": [
               "android",
               "java",
@@ -2992,7 +2992,7 @@
             "id": 80179724,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T09:18:15Z",
+            "last_commit": "2026-11-28T09:47:43Z",
             "open_issues": 117,
             "owner": "meta",
             "repo": "litho",
@@ -3014,10 +3014,10 @@
             "language": "Java",
             "license": "NOASSERTION",
             "last_commit": "2026-11-27T07:49:00Z",
-            "open_issues": 571,
+            "open_issues": 570,
             "owner": "Tencent",
             "repo": "tinker",
-            "stars": 17677,
+            "stars": 17680,
             "topics": [
               "android",
               "dynamic",
@@ -3113,7 +3113,7 @@
             "open_issues": 94,
             "owner": "singwhatiwanna",
             "repo": "dynamic-load-apk",
-            "stars": 5985,
+            "stars": 5984,
             "topics": []
           },
           "first_seen": "2026-08-28T18:58:02.552Z"
@@ -3186,7 +3186,7 @@
             "open_issues": 347,
             "owner": "Qihoo360",
             "repo": "RePlugin",
-            "stars": 7338,
+            "stars": 7337,
             "topics": []
           },
           "first_seen": "2026-08-28T18:58:02.552Z"
@@ -3232,7 +3232,7 @@
             "open_issues": 171,
             "owner": "asLody",
             "repo": "VirtualApp",
-            "stars": 11147,
+            "stars": 11148,
             "topics": [
               "android",
               "framework",
@@ -3258,7 +3258,7 @@
             "open_issues": 162,
             "owner": "android-hacker",
             "repo": "VirtualXposed",
-            "stars": 16098,
+            "stars": 16096,
             "topics": [
               "android",
               "aop",
@@ -3421,7 +3421,7 @@
             "open_issues": 340,
             "owner": "CymChad",
             "repo": "BaseRecyclerViewAdapterHelper",
-            "stars": 24554,
+            "stars": 24555,
             "topics": [
               "android",
               "android-library",
@@ -3565,7 +3565,7 @@
             "open_issues": 149,
             "owner": "greenrobot",
             "repo": "EventBus",
-            "stars": 24671,
+            "stars": 24670,
             "topics": []
           },
           "first_seen": "2026-08-28T18:58:02.552Z"
@@ -3586,7 +3586,7 @@
             "open_issues": 7,
             "owner": "alibaba",
             "repo": "ARouter",
-            "stars": 14446,
+            "stars": 14445,
             "topics": [
               "android",
               "componentization",
@@ -3652,11 +3652,11 @@
             "id": 2562751,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T16:06:28Z",
+            "last_commit": "2026-11-28T00:13:51Z",
             "open_issues": 0,
             "owner": "zxing",
             "repo": "zxing",
-            "stars": 34229,
+            "stars": 34260,
             "topics": [
               "android",
               "barcode",
@@ -3729,11 +3729,11 @@
             "id": 7968417,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-26T22:07:56Z",
-            "open_issues": 369,
+            "last_commit": "2026-11-27T19:23:31Z",
+            "open_issues": 370,
             "owner": "google",
             "repo": "dagger",
-            "stars": 17686,
+            "stars": 17687,
             "topics": []
           },
           "first_seen": "2026-08-28T18:58:02.552Z"
@@ -3754,7 +3754,7 @@
             "open_issues": 32,
             "owner": "permissions-dispatcher",
             "repo": "PermissionsDispatcher",
-            "stars": 11139,
+            "stars": 11138,
             "topics": [
               "android",
               "java",
@@ -3949,7 +3949,7 @@
             "id": 5890835,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-26T12:03:20Z",
+            "last_commit": "2026-11-28T06:30:48Z",
             "open_issues": 3,
             "owner": "ACRA",
             "repo": "acra",
@@ -3979,7 +3979,7 @@
             "open_issues": 7,
             "owner": "Ereza",
             "repo": "CustomActivityOnCrash",
-            "stars": 3749,
+            "stars": 3748,
             "topics": []
           },
           "first_seen": "2026-08-28T18:58:02.552Z"
@@ -3996,11 +3996,11 @@
             "id": 102137661,
             "language": "Java",
             "license": "MIT",
-            "last_commit": "2026-11-27T00:07:07Z",
-            "open_issues": 198,
+            "last_commit": "2026-11-28T12:59:13Z",
+            "open_issues": 199,
             "owner": "uber",
             "repo": "NullAway",
-            "stars": 4137,
+            "stars": 4138,
             "topics": [
               "android",
               "java",
@@ -4086,7 +4086,7 @@
             "open_issues": 143,
             "owner": "android10",
             "repo": "Android-CleanArchitecture",
-            "stars": 15527,
+            "stars": 15526,
             "topics": [
               "android",
               "android-application",
@@ -4213,7 +4213,7 @@
             "open_issues": 167,
             "owner": "shwenzhang",
             "repo": "AndResGuard",
-            "stars": 8640,
+            "stars": 8641,
             "topics": []
           },
           "first_seen": "2026-08-28T18:58:02.552Z"
@@ -4230,11 +4230,11 @@
             "id": 867564,
             "language": "Java",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T15:46:47Z",
-            "open_issues": 397,
+            "last_commit": "2026-11-28T14:24:33Z",
+            "open_issues": 400,
             "owner": "robolectric",
             "repo": "robolectric",
-            "stars": 6111,
+            "stars": 6113,
             "topics": [
               "android",
               "java",
@@ -4257,7 +4257,7 @@
             "language": "Java",
             "license": "MIT",
             "last_commit": "2026-11-26T21:46:42Z",
-            "open_issues": 511,
+            "open_issues": 510,
             "owner": "mockito",
             "repo": "mockito",
             "stars": 15455,
@@ -4479,7 +4479,7 @@
             "open_issues": 78,
             "owner": "iBotPeaches",
             "repo": "Apktool",
-            "stars": 27396,
+            "stars": 27404,
             "topics": [
               "9patch",
               "android",
@@ -4633,7 +4633,7 @@
             "open_issues": 129,
             "owner": "android",
             "repo": "testing-samples",
-            "stars": 9291,
+            "stars": 9292,
             "topics": [
               "sample"
             ]
@@ -4735,7 +4735,7 @@
             "open_issues": 627,
             "owner": "google",
             "repo": "ExoPlayer",
-            "stars": 21935,
+            "stars": 21936,
             "topics": []
           },
           "first_seen": "2026-08-28T18:58:02.552Z"
@@ -4756,7 +4756,7 @@
             "open_issues": 210,
             "owner": "naman14",
             "repo": "Timber",
-            "stars": 7031,
+            "stars": 7032,
             "topics": [
               "android",
               "material-design",
@@ -4832,7 +4832,7 @@
             "open_issues": 115,
             "owner": "android",
             "repo": "camera-samples",
-            "stars": 5471,
+            "stars": 5472,
             "topics": [
               "kotlin",
               "sample",
@@ -4878,7 +4878,7 @@
             "open_issues": 34,
             "owner": "jaydenxiao2016",
             "repo": "AndroidFire",
-            "stars": 2634,
+            "stars": 2635,
             "topics": []
           },
           "first_seen": "2026-08-28T18:58:02.552Z"
@@ -5017,7 +5017,7 @@
             "id": 16598287,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-21T02:07:14Z",
+            "last_commit": "2026-11-28T00:58:32Z",
             "open_issues": 40,
             "owner": "muzei",
             "repo": "muzei",
@@ -5087,10 +5087,10 @@
             "language": "Java",
             "license": "MIT",
             "last_commit": "2025-05-12T12:56:04Z",
-            "open_issues": 130,
+            "open_issues": 131,
             "owner": "kdn251",
             "repo": "interviews",
-            "stars": 65582,
+            "stars": 65579,
             "topics": [
               "algorithm",
               "algorithm-challenges",
@@ -5132,7 +5132,7 @@
             "open_issues": 4,
             "owner": "JackyAndroid",
             "repo": "AndroidInterview-Q-A",
-            "stars": 7996,
+            "stars": 7997,
             "topics": [
               "android",
               "interview",
@@ -5157,7 +5157,7 @@
             "open_issues": 93,
             "owner": "francistao",
             "repo": "LearningNotes",
-            "stars": 13133,
+            "stars": 13132,
             "topics": [
               "android",
               "java",
@@ -5182,7 +5182,7 @@
             "open_issues": 52,
             "owner": "GcsSloop",
             "repo": "AndroidNote",
-            "stars": 9342,
+            "stars": 9343,
             "topics": [
               "android",
               "android-studio",
@@ -5271,7 +5271,7 @@
             "open_issues": 12,
             "owner": "hehonghui",
             "repo": "android-tech-frontier",
-            "stars": 10572,
+            "stars": 10571,
             "topics": [
               "android-architecture",
               "android-testing",
@@ -5299,7 +5299,7 @@
             "open_issues": 8,
             "owner": "android-cn",
             "repo": "android-open-project-analysis",
-            "stars": 6560,
+            "stars": 6559,
             "topics": []
           },
           "first_seen": "2026-08-28T18:58:02.552Z"
@@ -5419,7 +5419,7 @@
             "open_issues": 0,
             "owner": "ziishaned",
             "repo": "learn-regex",
-            "stars": 46032,
+            "stars": 46030,
             "topics": [
               "learn-regex",
               "regex",
@@ -5471,10 +5471,10 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2024-06-09T06:54:22Z",
-            "open_issues": 81,
+            "open_issues": 82,
             "owner": "algorithm-visualizer",
             "repo": "algorithm-visualizer",
-            "stars": 49590,
+            "stars": 49592,
             "topics": [
               "algorithm",
               "animation",
@@ -5497,10 +5497,10 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2026-09-29T06:42:05Z",
-            "open_issues": 54,
+            "open_issues": 55,
             "owner": "mzlogin",
             "repo": "awesome-adb",
-            "stars": 12563,
+            "stars": 12562,
             "topics": [
               "android",
               "android-adb",
@@ -5522,10 +5522,10 @@
             "language": "Python",
             "license": "CC-BY-4.0",
             "last_commit": "2026-11-27T01:01:33Z",
-            "open_issues": 118,
+            "open_issues": 123,
             "owner": "EbookFoundation",
             "repo": "free-programming-books",
-            "stars": 402371,
+            "stars": 402393,
             "topics": [
               "books",
               "education",
@@ -5549,10 +5549,10 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2026-09-15T01:10:09Z",
-            "open_issues": 646,
+            "open_issues": 647,
             "owner": "donnemartin",
             "repo": "system-design-primer",
-            "stars": 379465,
+            "stars": 379581,
             "topics": [
               "design",
               "design-patterns",
@@ -5587,7 +5587,7 @@
             "open_issues": 89,
             "owner": "open-android",
             "repo": "Android",
-            "stars": 15416,
+            "stars": 15417,
             "topics": [
               "android",
               "java"
@@ -5608,10 +5608,10 @@
             "language": null,
             "license": "CC-BY-SA-4.0",
             "last_commit": "2026-09-23T10:50:49Z",
-            "open_issues": 57,
+            "open_issues": 55,
             "owner": "akullpp",
             "repo": "awesome-java",
-            "stars": 49655,
+            "stars": 49661,
             "topics": [
               "awesome",
               "awesome-list"
@@ -5632,10 +5632,10 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2026-11-22T07:31:31Z",
-            "open_issues": 0,
+            "open_issues": 1,
             "owner": "JStumpp",
             "repo": "awesome-android",
-            "stars": 12486,
+            "stars": 12490,
             "topics": [
               "android-development",
               "android-library",
@@ -5664,7 +5664,7 @@
             "open_issues": 44,
             "owner": "wasabeef",
             "repo": "awesome-android-ui",
-            "stars": 58695,
+            "stars": 58706,
             "topics": [
               "android",
               "awesome",
@@ -5788,7 +5788,7 @@
             "open_issues": 34,
             "owner": "Trinea",
             "repo": "android-open-project",
-            "stars": 31818,
+            "stars": 31820,
             "topics": [
               "android",
               "open-source-project"
@@ -5808,11 +5808,11 @@
             "id": 51148780,
             "language": "Kotlin",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-25T17:41:46Z",
+            "last_commit": "2026-11-28T01:25:31Z",
             "open_issues": 231,
             "owner": "android",
             "repo": "architecture-samples",
-            "stars": 45916,
+            "stars": 45919,
             "topics": [
               "android",
               "android-architecture",
@@ -5835,10 +5835,10 @@
             "language": "JavaScript",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T13:17:09Z",
-            "open_issues": 21,
+            "open_issues": 22,
             "owner": "Snailclimb",
             "repo": "JavaGuide",
-            "stars": 159694,
+            "stars": 159696,
             "topics": [
               "agent",
               "ai",
@@ -5873,7 +5873,7 @@
             "open_issues": 1,
             "owner": "doocs",
             "repo": "advanced-java",
-            "stars": 79208,
+            "stars": 79207,
             "topics": [
               "advanced-java",
               "distributed-search-engine",
@@ -5965,7 +5965,7 @@
             "open_issues": 41,
             "owner": "YiiGuxing",
             "repo": "TranslationPlugin",
-            "stars": 11868,
+            "stars": 11867,
             "topics": [
               "android-studio",
               "deveco-studio",
@@ -6013,11 +6013,11 @@
             "id": 54346799,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-22T19:57:21Z",
-            "open_issues": 3032,
+            "last_commit": "2026-11-27T19:07:13Z",
+            "open_issues": 3057,
             "owner": "public-apis",
             "repo": "public-apis",
-            "stars": 501788,
+            "stars": 501877,
             "topics": [
               "api",
               "apis",
@@ -6052,7 +6052,7 @@
             "open_issues": 135,
             "owner": "pockethub",
             "repo": "PocketHub",
-            "stars": 9354,
+            "stars": 9352,
             "topics": []
           },
           "first_seen": "2026-08-28T18:58:02.552Z"
@@ -6098,7 +6098,7 @@
             "open_issues": 37,
             "owner": "getlantern",
             "repo": "lantern",
-            "stars": 16954,
+            "stars": 16966,
             "topics": [
               "accelerator",
               "censorship",
@@ -6127,7 +6127,7 @@
             "open_issues": 78,
             "owner": "shadowsocks",
             "repo": "shadowsocks-android",
-            "stars": 36861,
+            "stars": 36862,
             "topics": [
               "android",
               "shadowsocks"
@@ -6169,10 +6169,10 @@
             "language": "C",
             "license": "Apache-2.0",
             "last_commit": "2026-11-26T20:25:25Z",
-            "open_issues": 2964,
+            "open_issues": 2966,
             "owner": "Genymobile",
             "repo": "scrcpy",
-            "stars": 155925,
+            "stars": 156001,
             "topics": [
               "android",
               "c",
@@ -6224,10 +6224,10 @@
             "language": "Kotlin",
             "license": "GPL-3.0",
             "last_commit": "2026-11-24T06:21:30Z",
-            "open_issues": 65,
+            "open_issues": 62,
             "owner": "topjohnwu",
             "repo": "Magisk",
-            "stars": 64361,
+            "stars": 64377,
             "topics": []
           },
           "first_seen": "2026-08-28T18:58:02.552Z"
@@ -6248,7 +6248,7 @@
             "open_issues": 21,
             "owner": "topjohnwu",
             "repo": "MagiskManager",
-            "stars": 1603,
+            "stars": 1606,
             "topics": []
           },
           "first_seen": "2026-08-28T18:58:02.552Z"
@@ -6613,7 +6613,7 @@
                 "open_issues": 7,
                 "owner": "alibaba",
                 "repo": "ARouter",
-                "stars": 14446,
+                "stars": 14445,
                 "topics": [
                   "android",
                   "componentization",
@@ -6635,7 +6635,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T16:56:09.969Z",
+    "last_updated": "2026-11-28T15:46:59.190Z",
     "original_repository_info": {
       "archived": false,
       "description": "收集总结 Android 项目中值得推荐的优秀开源项目",
